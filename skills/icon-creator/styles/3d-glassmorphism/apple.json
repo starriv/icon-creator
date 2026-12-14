@@ -1,0 +1,7 @@
+{
+  "glass": true,
+  "specular": true,
+  "shadowOpacity": 0.32,
+  "light": "#F8FAFF,#D7E6FC",
+  "dark": "#24324A,#0B1122"
+}

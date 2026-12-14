@@ -13,6 +13,7 @@ import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
 import brand
+import styles
 
 PLATFORMS = {"iphone": ("iOS", "iphoneos"), "ipad": ("iOS", "iphoneos"),
              "mac": ("macOS", "macosx"), "watch": ("watchOS", "watchos")}
@@ -54,7 +55,7 @@ def fill(colors):
     return {"solid": stops[0]} if len(stops) == 1 else {"linear-gradient": stops}
 
 
-def compose(art, light, dark, platforms, dest):
+def compose(art, light, dark, platforms, dest, material):
     require(1 <= len(art) <= 4, "Use 1–4 layer groups, or supply an edited .icon for grouped artwork")
     square = [p for p, _ in platforms if p != "watchOS"]
     supported = {}
@@ -72,9 +73,9 @@ def compose(art, light, dark, platforms, dest):
         shutil.copyfile(source, target)
         spec["groups"].append({
             "name": source.stem,
-            "layers": [{"name": source.stem, "image-name": source.name, "glass": True}],
-            "shadow": {"kind": "neutral", "opacity": 0.32},
-            "specular": True, "translucency": {"enabled": False, "value": 0.5}})
+            "layers": [{"name": source.stem, "image-name": source.name, "glass": material["glass"]}],
+            "shadow": {"kind": "neutral", "opacity": material["shadowOpacity"]},
+            "specular": material["specular"], "translucency": {"enabled": False, "value": 0.5}})
     (dest / "icon.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False) + "\n")
 
 
@@ -146,6 +147,9 @@ def render(tool, icon, folder, platform, generation, view, size):
 
 def build(args, output):
     platforms = targets(args.targets)
+    if args.layers:
+        folder = styles.BUILTIN / "_template" if args.no_effects else styles.resolve(args.style)
+        material = styles.material(folder)
     common = output / "Common"
     common.mkdir()
     developer = Path(os.environ.get("DEVELOPER_DIR") or execute("xcode-select", "-p"))
@@ -173,7 +177,9 @@ def build(args, output):
             doc["supported-platforms"] = {"circles" if platform == "watchOS" else "squares": [platform]}
             config.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
         else:
-            compose(args.layers, args.light, args.dark, [(platform, sdk)], icon)
+            report["style"] = None if args.no_effects else folder.name
+            compose(args.layers, args.light or material["light"], args.dark or material["dark"],
+                    [(platform, sdk)], icon, material)
         if "layers" not in report:
             report["layers"] = inspect(icon, common / "Layers")
         report["targets"].append(compile_icon(icon, sdk, devices, minimum))
@@ -208,11 +214,16 @@ def main():
     inputs = parser.add_mutually_exclusive_group(required=True)
     inputs.add_argument("--source", type=Path)
     inputs.add_argument("--layers", nargs="+", type=Path, help="Back to front, one group per file")
-    parser.add_argument("--light", default="#F8FAFF,#D7E6FC")
-    parser.add_argument("--dark", default="#24324A,#0B1122")
+    style = parser.add_mutually_exclusive_group()
+    style.add_argument("--style", help="Style ID for new layers, defaults to the active style")
+    style.add_argument("--no-effects", action="store_true", help="Use neutral layers without a style preset")
+    parser.add_argument("--light")
+    parser.add_argument("--dark")
     parser.add_argument("--kit", type=Path, help="Prepared Common, Web and Android folders")
     parser.add_argument("--brand", type=Path, help="Brand JSON, including named sRGB colors")
     args = parser.parse_args()
+    if args.source and (args.style is not None or args.no_effects):
+        parser.error("--source preserves existing materials. Use --style or --no-effects with --layers.")
     brand.package(args.output, [args.source, args.kit], lambda root: build(args, root))
 
 

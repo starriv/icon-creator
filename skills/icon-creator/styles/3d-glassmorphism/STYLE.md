@@ -16,13 +16,28 @@ Design an icon for [product] in the 3D Glassmorphism Icons style. Combine the tr
 Sculpt [silhouette] from [color] optical glass, preserving [defining feature]. Keep the front face broad and clean, with substantial depth and continuous polished bevels. Let thin areas transmit light and thick edges concentrate color. Keep refraction and caustic highlights subtle. Use slightly raised, translucent milk glass for a secondary symbol if needed. Remove unrelated details. The silhouette must remain recognizable at 64 px.
 ```
 
-填入主体后按用途补充交付要求。Apple 图标按 [原生分层指南](apple.md) 拆分形体，在 Icon Composer 设置材质。Android 图标分离背景、前景与单色轮廓。独立网页插图可直接用下方完整版。用户指定风格时，以用户要求为准。
+填入主体后按用途补充交付要求。Apple 图标按技能的 Apple 分层指南拆分形体，在 Icon Composer 设置材质。Android 图标分离背景、前景与单色轮廓。独立网页插图可直接用下方完整版。用户指定风格时，以用户要求为准。
+
+## 平台适配
+
+- Apple 分层图标用形体叠合和明度差表现厚度，材质交给 Icon Composer。新图层初始值来自 [apple.json](apple.json)。保留正视构图，不把网页插图的倾角、占比或悬浮影烘焙进图层。
+- Android 在前景中用简洁的透光色阶和亮边表现玻璃，单色层靠轮廓和负空间保留识别特征。
+- 网页插图系列统一倒角厚度、左上柔光、轻微左倾、视觉大小和短投影。只有棱镜类主体默认使用多色光谱。
 
 ## 独立网页插图
 
 每次只生成一枚图标。复制中文或英文模板，把方括号替换为一条主体描述。支持参考图时，从本文同目录选一枚最接近的图标，附上这句指令。
 
 > 请沿用参考图的玻璃厚度、倒角、高光、透视、投影和画面占比。主体轮廓与颜色以本次文字描述为准。
+
+| 需要的造型 | 参考图 |
+|---|---|
+| 字母、厚实的单体标志 | [Vicu](vicu.webp) |
+| 镂空、几何棱镜与光谱 | [Prismix](prismix.webp) |
+| 多个柱体和前景符号 | [什么值得买](worth-buy-stocks.webp) |
+| 对称外形、嵌入式符号 | [PrivacyProbe](privacy-probe.webp) |
+| 圆润曲面、乳白色浮雕 | [CloudShuttle](cloudshuttle.webp) |
+| 折叠层次、微小点缀 | [Cloudflare Mail](cloudflare-mail-assistant.webp) |
 
 ### 中文模板
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Icon Creator"
-  short_description: "设计立体彩色玻璃拟物图标，生成跨平台分层素材与离线品牌页"
-  default_prompt: "用 $icon-creator 为当前项目设计一套 3D Glassmorphism Icons（立体彩色玻璃拟物图标），融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计，生成品牌页和跨平台素材包。"
+  short_description: "按可自定义的视觉风格设计跨平台图标，生成分层素材与品牌页"
+  default_prompt: "用 $icon-creator 按当前默认风格为项目设计一套跨平台图标，生成品牌页和素材包。"
