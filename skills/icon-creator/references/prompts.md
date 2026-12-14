@@ -1,17 +1,33 @@
-# Starriv 项目图标设计提示词
+# 3D Glassmorphism Icons（立体彩色玻璃拟物图标）
 
-根据 starriv.com 现有六枚图标整理的复用版。下面的角度、尺寸和光照是建议起点，未逐字还原原始生成指令。
+默认风格融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计。以下模板根据 starriv.com 的六枚图标整理，适用于新图标设计与风格改版。
 
-## 使用方法
+## 默认设计提示词
+
+```text
+为【产品】设计一枚 3D Glassmorphism Icons 风格的立体彩色玻璃拟物图标，融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计。
+
+用【主色】的光学玻璃塑造【主体轮廓】，保留【关键识别特征】。正面宽而干净，侧面有厚度，圆润的抛光倒角沿轮廓连续转折。薄处透光，厚处聚色，边缘出现克制的折射与焦散高光。需要辅助符号时，用略微浮起的乳白色半透明玻璃。去掉无关装饰，让主体在 64 px 下仍清晰可辨。
+```
+
+```text
+Design an icon for [product] in the 3D Glassmorphism Icons style. Combine the translucency of Apple Liquid Glass, the refraction of optical glass, and minimalist industrial design.
+
+Sculpt [silhouette] from [color] optical glass, preserving [defining feature]. Keep the front face broad and clean, with substantial depth and continuous polished bevels. Let thin areas transmit light and thick edges concentrate color. Keep refraction and caustic highlights subtle. Use slightly raised, translucent milk glass for a secondary symbol if needed. Remove unrelated details. The silhouette must remain recognizable at 64 px.
+```
+
+填入主体后按用途补充交付要求。Apple 图标按 [原生分层指南](apple.md) 拆分形体，在 Icon Composer 设置材质。Android 图标分离背景、前景与单色轮廓。独立网页插图可直接用下方完整版。用户指定风格时，以用户要求为准。
+
+## 独立网页插图
 
 每次只生成一枚图标。复制中文或英文模板，把方括号替换为一条主体描述。支持参考图时，从本文同目录选一枚最接近的图标，附上这句指令。
 
 > 请沿用参考图的玻璃厚度、倒角、高光、透视、投影和画面占比。主体轮廓与颜色以本次文字描述为准。
 
-## 中文通用模板
+### 中文模板
 
 ```text
-为极简个人作品集设计一枚独立的 3D 彩色光学玻璃图标。
+为极简个人作品集设计一枚独立的立体彩色玻璃拟物图标（3D Glassmorphism Icons），融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计。
 
 主体为【主体轮廓、主色、一个可选的识别细节】。
 
@@ -24,10 +40,10 @@
 不要圆角方形底板、背景色块、白底、棋盘格、地平线、环境场景、额外文字、水印、黑色描边、满屏彩虹、夸张光晕、镜头光斑或多余装饰。除非主体明确要求字母，否则不要加入任何字母或数字。
 ```
 
-## English template
+### English template
 
 ```text
-Create one standalone 3D icon for a minimalist personal portfolio.
+Create one standalone icon for a minimalist personal portfolio in the 3D Glassmorphism Icons style. Combine Apple Liquid Glass translucency, optical glass refraction, and minimalist industrial design.
 
 Subject: [silhouette, dominant color, and one optional identifying detail].
 
@@ -78,7 +94,7 @@ No rounded-square app tile, backdrop, white background, checkerboard, horizon, s
 
 ![Cloudflare Mail](cloudflare-mail-assistant.webp)
 
-## 出图检查
+## 独立网页插图检查
 
 - 在 64 像素下查看，轮廓和识别符号都应清楚。
 - 在浅色和深色底上各看一遍，边缘应干净，镂空和投影应自然透出底色。

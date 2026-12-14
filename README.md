@@ -2,6 +2,8 @@
 
 ## 功能
 
+默认风格为 **3D Glassmorphism Icons（立体彩色玻璃拟物图标）**，融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计。[中英文提示词与六个示例](skills/icon-creator/references/prompts.md)
+
 - **Apple 分层图标**　生成可编辑的 iOS 和 macOS `.icon` 源文件，预览六种外观。
 - **跨平台素材**　导出通用图层、Web 站点图标和 Android 自适应图标。
 - **离线品牌页**　在 `brand.html` 中查看图层、复制色值、按平台下载素材。

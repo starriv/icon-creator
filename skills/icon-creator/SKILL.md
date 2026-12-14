@@ -1,9 +1,18 @@
 ---
 name: icon-creator
-description: 设计跨平台 App 图标与品牌素材包，制作离线 brand.html 品牌页、外观预览和品牌色卡，按 iOS、macOS、通用、Web、Android 交付。支持苹果 App 图标、Apple 分层图标、Liquid Glass AppIcon 和 Icon Composer .icon 全套素材，适用于 iOS、iPadOS、macOS、watchOS、tvOS 和 visionOS。也可设计 Starriv 主页同款透明背景 3D 玻璃项目图标及中英文绘图提示词。普通界面按钮、SF Symbols 选型和通用玻璃界面不适用。
+description: 默认以 3D Glassmorphism Icons（立体彩色玻璃拟物图标）风格设计跨平台 App 图标与品牌素材包，制作离线 brand.html 品牌页、外观预览和品牌色卡，按 iOS、macOS、通用、Web、Android 交付。支持苹果 App 图标、Apple 分层图标、Liquid Glass AppIcon 和 Icon Composer .icon 全套素材，适用于 iOS、iPadOS、macOS、watchOS、tvOS 和 visionOS。也可设计 Starriv 主页同款透明背景 3D 玻璃项目图标及中英文绘图提示词。普通界面按钮、SF Symbols 选型和通用玻璃界面不适用。
 ---
 
 # Icon Creator
+
+## 默认视觉风格
+
+**3D Glassmorphism Icons（立体彩色玻璃拟物图标）**，融合 Apple Liquid Glass 的通透感、光学玻璃折射和极简工业设计。
+
+- 新设计和未指定风格的改版，先读 [默认设计提示词](references/prompts.md)，再选择平台和交付方式。只说「做一个图标」「苹果图标」或「全套图标」也使用这一风格。只要提示词时，返回填好主体、适配用途的完整提示词。
+- 用一个饱满的主轮廓承载品牌色。让抛光倒角、薄处透光、厚处聚色和边缘折射表现体积。正面保持干净，辅助标记可用乳白色半透明玻璃。缩小或转成单色时，仍能凭轮廓和负空间认出主体。
+- 用户明确指定的风格、品牌规范和必须保留的特征优先。只整理素材、转换格式或制作品牌页时保持原设计。
+- 独立网页插图使用透明背景和短投影。Apple 分层图标用原生材质表现通透和折射。Android 自适应图标以独立前景、背景表现层次，单色层保留轮廓。不要将网页插图的底色、视角、投影或尺寸套用到所有平台。
 
 ## 选择交付方式
 
@@ -19,7 +28,7 @@ description: 设计跨平台 App 图标与品牌素材包，制作离线 brand.h
 - 从用户简报或当前项目简介提取核心用途，用一句话确定「一个主轮廓、一个主色、至多一个辅助符号」。保留用户指定的品牌色、标志结构和用途。只有缺少主体且无法合理推断时，才询问项目用途。
 - 用户若指定了平台、背景、尺寸或文件格式，按实际交付需求调整模板。独立网页插图默认透明。应用商店图标应按目标平台要求另做适配。
 
-## 配置风格与参考图
+## 网页插图参考图
 
 阅读 [中英文模板和六个实例](references/prompts.md)，选择一种语言，替换主体占位符并删去与当前要求冲突的默认值。按主体几何形状挑选最接近的一张参考图。需要生成图片时，先查看该图，再用工具支持的参考图方式传入。自带参考图控制材质、透视、光照和占比，用户提供的图案决定新主体。提示词中写清哪些元素需要保留，避免把旧图中的字母、箭头或星星带进新设计。
 
@@ -32,7 +41,7 @@ description: 设计跨平台 App 图标与品牌素材包，制作离线 brand.h
 | 圆润曲面、乳白色浮雕 | [CloudShuttle](references/cloudshuttle.webp) |
 | 折叠层次、微小点缀 | [Cloudflare Mail](references/cloudflare-mail-assistant.webp) |
 
-## 交付前检查
+## 网页插图交付前检查
 
 同系列默认每枚单独出图，统一倒角厚度、左上柔光、轻微左倾、视觉大小和短投影。让不同主体在缩小后凭轮廓就能区分。只有棱镜类主体默认使用多色光谱。
 
