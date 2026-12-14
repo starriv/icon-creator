@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1536"
+    android:viewportHeight="1536">
+    <!-- Center the 1024 × 1024 AppIcon artwork in the 72dp visible area. -->
+    <group
+        android:translateX="256"
+        android:translateY="256">
+        <path android:pathData="M148 328V269A121 121 0 0 1 269 148H328A30 30 0 0 1 328 208H269A61 61 0 0 0 208 269V328A30 30 0 0 1 148 328Z M696 148H755A121 121 0 0 1 876 269V328A30 30 0 0 1 816 328V269A61 61 0 0 0 755 208H696A30 30 0 0 1 696 148Z M876 696V755A121 121 0 0 1 755 876H696A30 30 0 0 1 696 816H755A61 61 0 0 0 816 755V696A30 30 0 0 1 876 696Z M328 876H269A121 121 0 0 1 148 755V696A30 30 0 0 1 208 696V755A61 61 0 0 0 269 816H328A30 30 0 0 1 328 876Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="512"
+                    android:startY="148"
+                    android:endX="512"
+                    android:endY="876"
+                    android:startColor="#109CFF"
+                    android:endColor="#1246E6"
+                    android:type="linear" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M512 213.58C374.4 213.58 271.2 315.06 271.2 449.22C271.2 524.9 306.46 575.64 356.34 636.7L484.48 792.36C499.96 811.28 524.04 811.28 539.52 792.36L667.66 636.7C717.54 575.64 752.8 524.9 752.8 449.22C752.8 315.06 649.6 213.58 512 213.58Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="512"
+                    android:startY="213.58"
+                    android:endX="512"
+                    android:endY="806.55"
+                    android:startColor="#0DB5FF"
+                    android:endColor="#0638F5"
+                    android:type="linear" />
+            </aapt:attr>
+        </path>
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M424.968 593.872Q410.778 593.872 410.778 579.682V321.424Q410.778 307.234 424.968 307.234H531.866C591.464 307.234 629.304 346.02 629.304 403.726C629.304 463.324 590.518 501.164 531.866 501.164H484.566V579.682Q484.566 593.872 470.376 593.872ZM484.566 371.562V436.836H528.082C565.922 436.836 566.868 371.562 528.082 371.562Z" />
+    </group>
+</vector>

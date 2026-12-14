@@ -1,0 +1,4 @@
+interface:
+  display_name: "Starriv 图标设计"
+  short_description: "设计分层 App 图标，生成跨平台素材包和可离线浏览的品牌页"
+  default_prompt: "用 $starriv-icons 为我的项目设计一套图标，交付 Apple 原生分层源包、通用、Web 和 Android 素材，在 brand.html 中展示所有外观、图层与品牌色。"

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="Sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#167EFF"/><stop offset="1" stop-color="#0D227B"/></linearGradient>
+    <linearGradient id="Valley" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#42CDFD"/><stop offset="1" stop-color="#5242F0"/></linearGradient>
+    <linearGradient id="FarSlope" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#B2E8FF"/><stop offset="1" stop-color="#489AFF"/></linearGradient>
+    <linearGradient id="Rise" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#93FFF6"/><stop offset="1" stop-color="#0DB7FF"/></linearGradient>
+    <linearGradient id="Summit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E5F6FF"/></linearGradient>
+    <linearGradient id="Price" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFE879"/><stop offset="1" stop-color="#FF981F"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="226" fill="url(#Sky)"/>
+  <g transform="translate(0 30)">
+    <path fill="url(#Valley)" d="M355 310H395C427 310 445 322 456 348L556 593L535 710H477C455 710 446 701 433 669L325 410L328 338Q329 310 355 310Z"/>
+    <path fill="url(#FarSlope)" d="M629 310H680C707 310 726 324 737 349L876 668C890 700 874 724 839 724H763C742 724 731 715 725 697L606 404L605 337Q605 310 629 310Z"/>
+    <path fill="url(#Rise)" d="M148 668L287 349C298 324 317 310 344 310H395C427 310 445 322 456 348C443 324 422 324 409 355L299 697C293 715 282 724 261 724H185C150 724 134 700 148 668Z"/>
+    <path fill="url(#Summit)" d="M477 724C443 724 426 697 440 665L568 348C579 322 597 310 629 310H680C707 310 726 324 737 349C725 327 703 332 692 366L587 697C580 714 567 724 549 724Z"/>
+    <circle cx="512" cy="245" r="73" fill="url(#Price)"/>
+  </g>
+</svg>

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <path transform="translate(512 512) scale(0.86) translate(-512 -512) translate(512 440) scale(1.1) translate(-512 -440)" fill="#FFFFFF" fill-rule="evenodd" d="M420 592Q405 592 405 577V304Q405 289 420 289H533C596 289 636 330 636 391C636 454 595 494 533 494H483V577Q483 592 468 592ZM483 357V426H529C569 426 570 357 529 357Z"/>
+</svg>

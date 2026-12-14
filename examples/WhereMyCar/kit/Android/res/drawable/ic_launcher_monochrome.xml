@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Match the foreground scale using the 768-unit notification mark on a 1536-unit canvas. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_parking_status"
+    android:inset="25%" />

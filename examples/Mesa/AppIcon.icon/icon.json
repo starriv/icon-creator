@@ -1,0 +1,235 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "srgb:0.08627,0.49412,1.00000,1",
+          "srgb:0.05098,0.13333,0.48235,1"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.05098,0.16078,0.38039,1",
+          "srgb:0.01176,0.03922,0.12549,1"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Price",
+      "layers": [
+        {
+          "image-name": "05-Price.svg",
+          "name": "Price",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,0.90980,0.47451,1",
+                  "srgb:1.00000,0.59608,0.12157,1"
+                ]
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,0.91765,0.51373,1",
+                  "srgb:1.00000,0.58431,0.09020,1"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.26
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Summit",
+      "layers": [
+        {
+          "image-name": "04-Summit.svg",
+          "name": "Summit",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,1.00000,1.00000,1",
+                  "srgb:0.89804,0.96471,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "srgb:1.00000,1.00000,1.00000,1",
+                  "srgb:0.80392,0.91765,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Rise",
+      "layers": [
+        {
+          "image-name": "03-Rise.svg",
+          "name": "Rise",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.57647,1.00000,0.96471,1",
+                  "srgb:0.05098,0.71765,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.50196,0.96863,1.00000,1",
+                  "srgb:0.00000,0.67059,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.86275,0.86275,0.86275,1"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.17
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Return folds",
+      "layers": [
+        {
+          "image-name": "02-FarSlope.svg",
+          "name": "FarSlope",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.69804,0.90980,1.00000,1",
+                  "srgb:0.28235,0.60392,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.55294,0.85490,1.00000,1",
+                  "srgb:0.15294,0.40392,1.00000,1"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.70980,0.70980,0.70980,1"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "01-Valley.svg",
+          "name": "Valley",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.25882,0.80392,0.99216,1",
+                  "srgb:0.32157,0.25882,0.94118,1"
+                ]
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "srgb:0.14510,0.60000,1.00000,1",
+                  "srgb:0.25882,0.20392,0.77647,1"
+                ]
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.50588,0.50588,0.50588,1"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.15
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "lighting": "individual"
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "iOS"
+    ]
+  }
+}
