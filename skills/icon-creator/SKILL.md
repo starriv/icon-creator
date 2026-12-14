@@ -1,9 +1,9 @@
 ---
-name: starriv-icons
+name: icon-creator
 description: 设计跨平台 App 图标与品牌素材包，制作离线 brand.html 品牌页、外观预览和品牌色卡，按 iOS、macOS、通用、Web、Android 交付。支持苹果 App 图标、Apple 分层图标、Liquid Glass AppIcon 和 Icon Composer .icon 全套素材，适用于 iOS、iPadOS、macOS、watchOS、tvOS 和 visionOS。也可设计 Starriv 主页同款透明背景 3D 玻璃项目图标及中英文绘图提示词。普通界面按钮、SF Symbols 选型和通用玻璃界面不适用。
 ---
 
-# Starriv 图标设计
+# Icon Creator
 
 ## 选择交付方式
 
